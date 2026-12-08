@@ -1,0 +1,20 @@
+[
+    {
+        "full_name": "Azalfah",
+        "username": "azalfah",
+        "email": "azalfah@gmail.com",
+        "salt": "33d7348d1ca8d01d7bce57c3a3774a8d",
+        "password_hash": "c0862a2fb3998dbcc5587b84fa64c48fd481bea1ca40550f6a5e8961242784d3",
+        "role": "Admin",
+        "status": "active"
+    },
+    {
+        "full_name": "emaan",
+        "username": "emaan",
+        "email": "emaan@gmail.com",
+        "salt": "b5637160a55592635bfe54eb32418b3f",
+        "password_hash": "de39f431cfbfdc6d48544dc47195f31c6be15f714afe87bb72a7d9cb5fdc456b",
+        "role": "HR Staff",
+        "status": "active"
+    }
+]
