@@ -21,10 +21,17 @@ app.config["SECRET_KEY"] = os.environ.get("PAYSPHERE_SECRET_KEY", "change-this-l
 app.config["SESSION_COOKIE_SAMESITE"] = "Lax"
 app.config["SESSION_COOKIE_HTTPONLY"] = True
 
-CORS(app, resources={r"/api/*": {"origins": [
-    "http://127.0.0.1:5500", "http://localhost:5500",
-    "http://127.0.0.1:5501", "http://localhost:5501"
-]}}, supports_credentials=True)
+CORS(
+    app,
+    resources={
+        r"/api/*": {
+            "origins": [
+                "https://payroll-frontend-rho-seven.vercel.app"
+            ]
+        }
+    },
+    supports_credentials=True
+)
 
 def get_app():
     """Reload JSON data for each request so changes are always current."""
