@@ -26,7 +26,7 @@ CORS(
     resources={
         r"/api/*": {
             "origins": [
-                "https://payroll-frontend-rho-seven.vercel.app"
+                "https://payroll-frontend-n7p1.vercel.app/"
             ]
         }
     },
